@@ -1,0 +1,4 @@
+
+export const API_BASE_URL = 'http://172.18.100.89:8166/api';
+
+
