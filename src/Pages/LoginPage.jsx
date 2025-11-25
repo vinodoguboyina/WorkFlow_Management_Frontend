@@ -1,16 +1,16 @@
-import { useState, useEffect } from 'react';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { useEffect, useState } from 'react';
 import {
+  Alert,
   Dimensions,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
   StyleSheet,
-  View,
-  Alert
+  View
 } from 'react-native';
 import { Button, Text, TextInput } from 'react-native-paper';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { API_BASE_URL } from '../Config/auth';
 
 const { width, height } = Dimensions.get('window');
@@ -288,6 +288,7 @@ const styles = StyleSheet.create({
   loginButtonLabel: {
     fontSize: width * 0.04,
     fontWeight: 'bold',
+    color: '#FFFFFF',
   },
   footer: {
     alignItems: 'center',

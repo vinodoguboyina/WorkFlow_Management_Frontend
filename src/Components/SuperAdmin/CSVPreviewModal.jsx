@@ -123,7 +123,7 @@ const CSVPreviewModal = ({ visible, onDismiss, parsedData, onCreateOrders }) => 
           <Button mode="outlined" onPress={onDismiss} style={styles.cancelBtn} textColor="#344955">
             Cancel
           </Button>
-          <Button mode="contained" onPress={handleCreateAll} style={styles.createBtn} buttonColor="#344955" loading={loading} disabled={loading || editableOrders.length === 0}>
+          <Button mode="contained" onPress={handleCreateAll} style={styles.createBtn} buttonColor="#344955" textColor="#FFFFFF" loading={loading} disabled={loading || editableOrders.length === 0}>
             Create {editableOrders.length}
           </Button>
         </View>

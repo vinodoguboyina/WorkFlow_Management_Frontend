@@ -133,6 +133,7 @@ const OrderUpdateModal = ({ visible, order, onClose, onUpdate }) => {
                   loading={updating}
                   disabled={updating}
                   buttonColor="#344955"
+                  textColor="#FFFFFF"
                   style={styles.btnSubmit}
                 >
                   Update

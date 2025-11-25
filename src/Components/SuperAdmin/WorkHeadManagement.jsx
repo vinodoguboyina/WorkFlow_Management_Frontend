@@ -11,6 +11,7 @@ const WorkHeadManagement = ({ superadminId, onUpdate }) => {
   const [showForm, setShowForm] = useState(false);
   const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({ name: '', employee_id: '', password: '' });
+  const [showPassword, setShowPassword] = useState(false);
 
   useEffect(() => {
     fetchWorkheads();
@@ -156,16 +157,30 @@ const WorkHeadManagement = ({ superadminId, onUpdate }) => {
               label="Password"
               value={formData.password}
               onChangeText={(text) => setFormData(prev => ({ ...prev, password: text }))}
-              secureTextEntry
+              secureTextEntry={!showPassword}
               mode="outlined"
               style={styles.input}
               outlineColor="#344955"
               activeOutlineColor="#F9AA33"
               left={<TextInput.Icon icon="lock" />}
+              right={
+                <TextInput.Icon
+                  icon={showPassword ? 'eye-off' : 'eye'}
+                  onPress={() => setShowPassword(prev => !prev)}
+                />
+              }
               theme={{ colors: { text: '#344955', placeholder: '#999999' } }}
               textColor="#344955"
             />
-            <Button mode="contained" onPress={handleCreate} loading={loading} disabled={loading} style={styles.submitButton} buttonColor="#344955">
+            <Button
+              mode="contained"
+              onPress={handleCreate}
+              loading={loading}
+              disabled={loading}
+              style={styles.submitButton}
+              buttonColor="#344955"
+              textColor="#FFFFFF"
+            >
               Create WorkHead
             </Button>
           </Card.Content>

@@ -1,5 +1,5 @@
-import { useEffect, useState, useCallback } from 'react';
-import { Alert, Dimensions, FlatList, StyleSheet, View, TouchableOpacity } from 'react-native';
+import { useCallback, useEffect, useState } from 'react';
+import { Alert, Dimensions, FlatList, StyleSheet, TouchableOpacity, View } from 'react-native';
 import { Button, Card, IconButton, Text, TextInput } from 'react-native-paper';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 import { API_BASE_URL } from '../../Config/auth';
@@ -275,6 +275,7 @@ const StageManagement = ({ superadminId, onUpdate }) => {
               disabled={loading || availableWorkheads.length === 0}
               style={styles.submitButton}
               buttonColor="#344955"
+              textColor="#FFFFFF"
             >
               Create Stage
             </Button>

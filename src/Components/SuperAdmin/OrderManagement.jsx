@@ -426,6 +426,7 @@ const OrderManagement = ({ superadminId, onUpdate, showCompletedOrders = true })
               disabled={loading} 
               style={styles.submitBtn} 
               buttonColor="#344955"
+              textColor="#FFFFFF"
             >
               Create Order
             </Button>
